@@ -215,6 +215,7 @@ initializes the feature implementations.
 - [Current architecture and source map](docs/ARCHITECTURE.md)
 - [Client targeting and version-rule decisions](docs/client-compatibility.md)
 - [Preference stores, backups and provider authorization](docs/preference-architecture.md)
+- [Host analysis: WhatsApp 2.26.47.78 and the role of framework hooks](docs/host-hooks-analysis.md)
 
 These documents describe the public code. They distinguish implemented behavior
 from historical design proposals and from checks requiring a full APK or device.

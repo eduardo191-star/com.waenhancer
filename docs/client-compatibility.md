@@ -35,8 +35,8 @@ file. The earlier proposed `WaexVersionGate` and `WaexVersionRegistry` classes a
 not the current implementation.
 
 The validator reads `universal_supported_versions` from the WAEX package's
-resources, including when called inside a target process. At the documented
-commit, the built-in rules are `2.26.36.xx` through `2.26.41.xx`.
+resources, including when called inside a target process. At the time of
+writing, the built-in rules are `2.26.36.xx` through `2.26.42.xx`.
 [arrays.xml](../app/src/main/res/values/arrays.xml) is authoritative when those
 rules change. Rules may be exact strings or branch patterns ending in `.xx` or
 `.*`; they are string/prefix matches, not a numeric minimum/maximum interval.
